@@ -1,0 +1,4 @@
+interface:
+  display_name: "OpenDesk Skill 候选报告"
+  short_description: "统计本机 OpenDesk 任务并识别可沉淀成 Skill 的任务类型"
+  default_prompt: "请运行报告，统计最近 30 天 OpenDesk 历史任务并列出 Skill 候选类型。"
